@@ -19,7 +19,7 @@ By default the plugin makes **no network request**.
 
 Failed or tiny images are not requested again during the session. Sender domains are validated, so an email address cannot point a request at a path, a port, an IP address or your local network.
 
-**Turn a setting on:** quit Mailspring, then add it under the top-level `"*"` key of `config.json` (macOS: `~/Library/Application Support/Mailspring/config.json`):
+**Turn a setting on:** quit Mailspring, then add it under the top-level `"*"` key of `config.json` (macOS: `~/Library/Application Support/Mailspring/config.json`; Linux: `~/.config/Mailspring/config.json`):
 
 ```json
 "plugins": {
